@@ -1,5 +1,10 @@
-# Hi, I'm Ethan
+# Ethan Yang
 
-I'm a product engineer working on AI. Right now I'm building an RL environment for Factorio, and I'm generally into RL environments and AI observability.
+Student at Cornell. I build things, usually with some AI in them.
 
-Currently reading *Gödel, Escher, Bach*. When I'm not at a keyboard, I'm cooking.
+- [HSPorter](https://hsporter.com): AI tariff classification (co-founder)
+- [Scout](https://getscout.me): a trip planner you add to your group chat
+- [Ithaca Insights](https://ithacainsights.com): shows whether an Ithaca rental is overpriced
+- [ethanyang.io](https://ethanyang.io): the source is in this repo
+
+Previously product intern at SafetyWing.
